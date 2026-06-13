@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#F4F1EB" />
+  <rect x="0" y="0" width="640" height="360" fill="rgba(212,43,43,0.1)" />
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#2a2a2a" font-family="Arial, sans-serif" font-size="32" font-weight="700">Chocolate Shake #2</text>
+  <text x="50%" y="62%" dominant-baseline="middle" text-anchor="middle" fill="#555" font-family="Arial, sans-serif" font-size="18">Placeholder image</text>
+</svg>
